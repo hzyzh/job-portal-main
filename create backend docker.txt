@@ -1,0 +1,1 @@
+docker run -it -p 4000:4000 -v ./backend:/app --entrypoint sh --name job-portal-backend node:24-alpine
